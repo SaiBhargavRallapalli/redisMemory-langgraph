@@ -1,0 +1,4 @@
+langgraph 
+langgraph-checkpoint-redis
+langchain-openai
+dotenv
